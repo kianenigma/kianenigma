@@ -7,10 +7,10 @@ Have you ever thought, [what is a blockchain, actually](https://blog.kianenigma.
 <!--START_SECTION:cowsay-->
 ```
  _________________________________________
-/ Extreme fear can neither fight nor fly. \
+/ I think we are in Rats' Alley where the \
+| dead men lost their bones.              |
 |                                         |
-| -- William Shakespeare, "The Rape of    |
-\ Lucrece"                                /
+\ -- T.S. Eliot                           /
  -----------------------------------------
         \   ^__^
          \  (oo)\_______
