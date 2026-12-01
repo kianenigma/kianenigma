@@ -7,10 +7,8 @@ Have you ever thought, [what is a blockchain, actually](https://blog.kianenigma.
 <!--START_SECTION:cowsay-->
 ```
  _________________________________________
-/ I think we are in Rats' Alley where the \
-| dead men lost their bones.              |
-|                                         |
-\ -- T.S. Eliot                           /
+/ Truth will out this morning. (Which may \
+\ really mess things up.)                 /
  -----------------------------------------
         \   ^__^
          \  (oo)\_______
