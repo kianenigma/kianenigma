@@ -6,10 +6,9 @@ Have you ever thought, [what is a blockchain, actually](https://blog.kianenigma.
 
 <!--START_SECTION:cowsay-->
 ```
- __________________________________
-/ You are going to have a new love \
-\ affair.                          /
- ----------------------------------
+ _________________________________________
+< Q: How do you keep a moron in suspense? >
+ -----------------------------------------
         \   ^__^
          \  (oo)\_______
             (__)\       )\/\
