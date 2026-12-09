@@ -7,7 +7,8 @@ Have you ever thought, [what is a blockchain, actually](https://blog.kianenigma.
 <!--START_SECTION:cowsay-->
 ```
  _______________________________________
-< Be careful! UGLY strikes 9 out of 10! >
+/ You are fighting for survival in your \
+\ own sweet and gentle way.             /
  ---------------------------------------
         \   ^__^
          \  (oo)\_______
