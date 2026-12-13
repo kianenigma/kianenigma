@@ -6,12 +6,10 @@ Have you ever thought, [what is a blockchain, actually](https://blog.kianenigma.
 
 <!--START_SECTION:cowsay-->
 ```
- ________________________________________
-/ Writing is turning one's worst moments \
-| into money.                            |
-|                                        |
-\ -- J.P. Donleavy                       /
- ----------------------------------------
+ _____________________________________
+/ You display the wonderful traits of \
+\ charm and courtesy.                 /
+ -------------------------------------
         \   ^__^
          \  (oo)\_______
             (__)\       )\/\
