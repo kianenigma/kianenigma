@@ -7,8 +7,8 @@ Have you ever thought, [what is a blockchain, actually](https://blog.kianenigma.
 <!--START_SECTION:cowsay-->
 ```
  _____________________________________
-/ You display the wonderful traits of \
-\ charm and courtesy.                 /
+/ Don't you feel more like you do now \
+\ than you did when you came in?      /
  -------------------------------------
         \   ^__^
          \  (oo)\_______
