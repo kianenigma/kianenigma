@@ -6,12 +6,9 @@ Have you ever thought, [what is a blockchain, actually](https://blog.kianenigma.
 
 <!--START_SECTION:cowsay-->
 ```
- ________________________________________
-/ It usually takes more than three weeks \
-| to prepare a good impromptu speech.    |
-|                                        |
-\ -- Mark Twain                          /
- ----------------------------------------
+ ______________________________________
+< Stay away from flying saucers today. >
+ --------------------------------------
         \   ^__^
          \  (oo)\_______
             (__)\       )\/\
