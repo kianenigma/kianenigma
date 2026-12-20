@@ -7,7 +7,8 @@ Have you ever thought, [what is a blockchain, actually](https://blog.kianenigma.
 <!--START_SECTION:cowsay-->
 ```
  ______________________________________
-< Stay away from flying saucers today. >
+/ You will hear good news from one you \
+\ thought unfriendly to you.           /
  --------------------------------------
         \   ^__^
          \  (oo)\_______
