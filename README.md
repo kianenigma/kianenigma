@@ -6,10 +6,10 @@ Have you ever thought, [what is a blockchain, actually](https://blog.kianenigma.
 
 <!--START_SECTION:cowsay-->
 ```
- ______________________________________
-/ You will hear good news from one you \
-\ thought unfriendly to you.           /
- --------------------------------------
+ ________________________________
+/ Never look up when dragons fly \
+\ overhead.                      /
+ --------------------------------
         \   ^__^
          \  (oo)\_______
             (__)\       )\/\
