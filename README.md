@@ -7,11 +7,10 @@ Have you ever thought, [what is a blockchain, actually](https://blog.kianenigma.
 <!--START_SECTION:cowsay-->
 ```
  ________________________________________
-/ No group of professionals meets except \
-| to conspire against the public at      |
-| large.                                 |
+/ Never laugh at live dragons.           \
 |                                        |
-\ -- Mark Twain                          /
+| -- Bilbo Baggins [J.R.R. Tolkien, "The |
+\ Hobbit"]                               /
  ----------------------------------------
         \   ^__^
          \  (oo)\_______
