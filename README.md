@@ -7,10 +7,11 @@ Have you ever thought, [what is a blockchain, actually](https://blog.kianenigma.
 <!--START_SECTION:cowsay-->
 ```
  _________________________________________
-/ But, for my own part, it was Greek to   \
-| me.                                     |
+/ Fame is a vapor; popularity an          \
+| accident; the only earthly certainty is |
+| oblivion.                               |
 |                                         |
-\ -- William Shakespeare, "Julius Caesar" /
+\ -- Mark Twain                           /
  -----------------------------------------
         \   ^__^
          \  (oo)\_______
