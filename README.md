@@ -6,10 +6,9 @@ Have you ever thought, [what is a blockchain, actually](https://blog.kianenigma.
 
 <!--START_SECTION:cowsay-->
 ```
- ____________________________________
-/ You will gain money by a fattening \
-\ action.                            /
- ------------------------------------
+ ________________
+< Chess tonight. >
+ ----------------
         \   ^__^
          \  (oo)\_______
             (__)\       )\/\
