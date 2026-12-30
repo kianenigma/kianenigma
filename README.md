@@ -6,9 +6,10 @@ Have you ever thought, [what is a blockchain, actually](https://blog.kianenigma.
 
 <!--START_SECTION:cowsay-->
 ```
- ________________
-< Chess tonight. >
- ----------------
+ ________________________________________
+/ Caution: breathing may be hazardous to \
+\ your health.                           /
+ ----------------------------------------
         \   ^__^
          \  (oo)\_______
             (__)\       )\/\
