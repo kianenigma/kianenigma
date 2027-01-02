@@ -6,10 +6,11 @@ Have you ever thought, [what is a blockchain, actually](https://blog.kianenigma.
 
 <!--START_SECTION:cowsay-->
 ```
- _____________________________________
-/ A visit to a fresh place will bring \
-\ strange work.                       /
- -------------------------------------
+ _______________________________________
+/ Tomorrow, this will be part of the    \
+| unchangeable past but fortunately, it |
+\ can still be changed today.           /
+ ---------------------------------------
         \   ^__^
          \  (oo)\_______
             (__)\       )\/\
